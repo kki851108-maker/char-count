@@ -1,0 +1,9 @@
+# 플러그인을 시험할 때 생기는 개인 글
+*.txt
+
+# 비밀값, 개인 설정
+.env
+.claude/settings.local.json
+
+# 자동으로 생기는 파일
+__pycache__/
